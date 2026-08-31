@@ -1,3 +1,5 @@
+
+
 ## TLDDC
 <!--This code use a previous work (https://github.com/vanthonguyen/treelogdefectsegmentation). The previous work first compute a centerline from a tree mesh (by accumulation in 3D voxels) then an estimation of the surface radius is done by the studies of rectangular patch around vertices mesh. This allows the computation of delta distance for each vertices. Finally a treshold  (Rosin) is compute to distinguish wich vertices is a part of defect or not. To know more about the previous work, there is an online demo : http://ipol-geometry.loria.fr/~kerautre/ipol_demo/TDD_IPOLDemo/ and there is an article :  ICPR 2016 "Segmentation of defects on log surface from terrestrial Lidar data".
 
@@ -47,7 +49,7 @@ https://floriandelconte.github.io/data_TLDC/data_ipol/examples.tar.gz
 ## Run the program
 Generate a relief map (for example *PathToMesh* can be : *../examples/INRAE1b/Alder1.off* ) :
 ```
-./segunroll -i *PathToMesh* -n
+./segunroll -i *PathToMesh* -o *OutputPrefix* -n
 ```
 Generate all relief map from all mesh in an directory (for example *PathToMeshDirectory* can be : *../examples/INRAE1a/*) :
 ```
